@@ -6,14 +6,14 @@ public class AreaOfRectangle {
         Scanner sc  = new Scanner(System.in);
         System.out.print("Enter the Length :");
         double length  = sc.nextDouble();
-        System.out.print("Enter the Breath :");
-        double breath =sc.nextDouble();
-        areaOfRectangle(length,breath);
+        System.out.print("Enter the Breadth :");
+        double breadth =sc.nextDouble();
+        areaOfRectangle(length,breadth);
         sc.close(); 
 
     }
-    static void areaOfRectangle(double length,double breath){
-        double areaOfRectangle =length*breath;
+    static void areaOfRectangle(double length,double breadth){
+        double areaOfRectangle =length*breadth;
         System.out.println("AREA OF RECTANGLE :"+areaOfRectangle);
     }
     
