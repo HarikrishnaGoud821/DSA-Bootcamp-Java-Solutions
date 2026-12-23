@@ -24,6 +24,10 @@ public class Palindrome {
             break;
         }
     }
-    System.out.println("Palindeom :"+isPalindrom);
+    if(isPalindrom == true){
+        System.out.println("PALINDROM ");
+    }else{
+    System.out.println("NOT A PALINDROM ");
     }
+}
 }
