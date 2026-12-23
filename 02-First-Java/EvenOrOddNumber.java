@@ -5,13 +5,41 @@ public class EvenOrOddNumber{
         Scanner sc =new Scanner(System.in);
         System.out.print("Enter the First Number :");
         int num1 = sc.nextInt();
-        System.out.print("Enter the Secound Number :");
-        int num2 = sc.nextInt();
-        if(num1>=num2){
-            System.out.println(num1+" Greatest Number");
-        }else{
-            System.out.println(num2+" Gratest Number");
+       
+        evenOrODD(num1);
+        sc.close();
+    }
+
+    static void evenOrODD(int num1){
+        if(num1 >0){
+            System.out.println("POSITIVE :");
+        if(num1 % 2 == 0 ){
+            System.out.println(num1+" Even Number");
+        }
+        else if(num1 ==0){
+            System.out.println(" 0 ZERO");
+        }
+        else if(num1 % 2 !=0){
+            System.out.println(num1+" Odd Number Number");
+        }
+        else{
+            System.out.println(num1+" Please Enter The Valid Input");
+        }
+    }else{
+        System.out.println("NEGITIVE :");
+        if(num1 % 2 == 0 ){
+            System.out.println(num1+" Even Number");
+        }
+        else if(num1 ==0){
+            System.out.println(" 0 ZERO");
+        }
+        else if(num1 % 2 !=0){
+            System.out.println(num1+" Odd Number Number");
+        }
+        else{
+            System.out.println(num1+" Please Enter The Valid Input");
         }
     }
 
+    }
 } 
