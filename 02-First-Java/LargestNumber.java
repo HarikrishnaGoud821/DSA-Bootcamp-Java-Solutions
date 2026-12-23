@@ -10,6 +10,7 @@ public class LargestNumber {
         System.out.print("Enter the Secount Number :");
         int num2 = sc.nextInt();
         largest(num1,num2);
+        sc.close();
     }
     static void largest(int num1,int num2){
         
