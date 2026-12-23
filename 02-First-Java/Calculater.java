@@ -15,11 +15,12 @@ public class Calculater {
             addition(num1,num2);
         }else if(operator == '-'){
             subtract(num1,num2);
-        }else if(operator == '-'){
+        }else if(operator == '*'){
             multipulaction(num1,num2);
-        }else if(operator == '-'){
+        }else if(operator == '/'){
             division(num1,num2);
-        }else{
+        }
+        else{
             System.out.println("✖️ Invalid valid Operation.");
         }
         sc.close();
@@ -40,7 +41,11 @@ public class Calculater {
         System.out.println("Multiplaction : "+multiplaction);
     }
     static void division(double num1,double num2){
+        if(num2 == 0){
+            System.out.println("NOT DIVISIBLE BY ZERO.");
+        }else{
         double division =num1 / num2;
         System.out.println("Division : "+division);
+        }
     }
 }
