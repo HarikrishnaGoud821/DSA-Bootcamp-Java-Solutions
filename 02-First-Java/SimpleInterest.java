@@ -11,6 +11,8 @@ public class SimpleInterest {
         System.out.print(" Enter the Rate of Interest : ");
         double interest = sc.nextDouble();
         simpleInterest(principal,time,interest);
+        sc.close();
+        
 
     }
     static void simpleInterest(double p,double t,double r){

@@ -8,7 +8,7 @@ public class Greeting {
         System.out.print("Enter the Name :");
         String  name = sc.next();
         greetings(name);
-
+        sc.close();
     }
     static void greetings(String name){
         System.out.println("Good Morning 🙏 "+name);
