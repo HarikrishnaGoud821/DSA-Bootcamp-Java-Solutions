@@ -7,10 +7,11 @@ public class PerimeterOfCircle {
         System.out.print("Enter the radies :");
         double radius =sc.nextDouble();
         perimeter(radius);
+        sc.close();
 
     }
     public static void perimeter(double radies){
-        double pi = Math.PI;
+        final double pi = Math.PI;
         double perimeter =2 * pi * radies;
         System.out.printf("Perimeter :%.2f",perimeter);
 
