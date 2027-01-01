@@ -18,6 +18,6 @@ public class Power {
         for (int i =0;i<expontional;i++){
             power *=base;
         }
-        System.out.printf("Equation : %d^%d = %d%n", base, expontional, power);
+        System.out.printf("Power: %d^%d = %d%n", base, expontional, power);
     }
 }
